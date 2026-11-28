@@ -1,8 +1,9 @@
 {
   "name": "king-sushi",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "dependencies": {
-    "@netlify/database": "^2.0.4"
-  }
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "cat site-part-*.txt > index.html", "start": "node server.js" },
+  "dependencies": { "mysql2": "^3.11.0" }
 }
