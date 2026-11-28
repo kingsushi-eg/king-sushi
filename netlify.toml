@@ -1,3 +1,6 @@
 [build]
   command = "cat site-part-*.txt > index.html"
   publish = "."
+
+[functions]
+  directory = "."

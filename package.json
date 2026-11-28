@@ -1,0 +1,6 @@
+{
+  "name": "king-sushi",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@netlify/neon": "latest" }
+}
