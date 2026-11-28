@@ -1,4 +1,4 @@
-import { neon } from '@netlify/neon';
+import { getDatabase } from '@netlify/database';
 
 const H = { 'content-type': 'application/json', 'cache-control': 'no-store' };
 const out = (o, st = 200) => new Response(JSON.stringify(o), { status: st, headers: H });
@@ -6,7 +6,7 @@ const same = (a, b) => typeof a === 'string' && typeof b === 'string' && a.lengt
 
 let ready;
 async function db() {
-  const sql = neon();
+  const sql = getDatabase().sql;
   if (!ready) ready = sql`CREATE TABLE IF NOT EXISTS ks_state (id int PRIMARY KEY, data jsonb NOT NULL, updated_at timestamptz DEFAULT now())`;
   await ready;
   return sql;

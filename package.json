@@ -2,5 +2,7 @@
   "name": "king-sushi",
   "private": true,
   "type": "module",
-  "dependencies": { "@netlify/neon": "latest" }
+  "dependencies": {
+    "@netlify/database": "^2.0.4"
+  }
 }
